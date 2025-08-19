@@ -29,5 +29,6 @@ This repository is organized as follows:
 To get a comprehensive understanding of the project, it is recommended to review the files in the following order:
 
 1.  **Start with `report.pdf`** to grasp the theoretical background and the overall results of the analysis.
-2.  **Explore `main.ipynb`** to see the practical, step-by-step application of the Spectral Clustering algorithm on the datasets. This script saves the matrix 'L' of the selected dataset to the file `matrix.npy`, which is then used to run the script `compare.py`
-3.  **Finally, run `compare.py`** to delve deeper into the numerical analysis and observe the efficiency trade-offs of the different eigenvalue computation methods.
+2.  **Install** the required frameworks from `requirements.txt`.
+3.  **Explore `main.ipynb`** to see the practical, step-by-step application of the Spectral Clustering algorithm on the datasets. This script saves the matrix 'L' of the selected dataset to the file `matrix.npy`, which is then used to run the script `compare.py`
+4.  **Finally, run `compare.py`** to delve deeper into the numerical analysis and observe the efficiency trade-offs of the different eigenvalue computation methods.
